@@ -1,0 +1,30 @@
+<BPQuenchingMethods><List>
+
+	<Def Name="BPQuenchingMethods_Yi"><!--淬炼之法-->
+		<DisplayName>阴阳炼体术</DisplayName>
+		<Desc>每次运转此法会对目标部位进行1次标准的淬炼，运转此法可淬炼出九阳九阴归元法的专属经脉属性。</Desc> 
+		<RollCount>1</RollCount> 
+		<LabelMoreCount>10</LabelMoreCount>
+		<CostScaleAddtion>0</CostScaleAddtion>
+		<CycleScaleAddtion>0</CycleScaleAddtion>
+		<LabelCacheWeightAddtion>
+			<li Name="MeridianCache" Va1ue="5000"/>
+		</LabelCacheWeightAddtion>
+		<SpecialFlag>NEEDCACHE_Cache3</SpecialFlag>
+	</Def>
+	
+	<Def Name="BPQuenchingMethods_Jiu"><!--淬炼之法-->
+		<DisplayName>九阳九阴炼体术</DisplayName>
+		<Desc>以九阳九阴炼体术对身躯进行淬炼，每次运转此法会对目标部位进行9次标准的淬炼，运转此法可淬炼出九阳九阴归元法的专属经脉属性。</Desc> 
+		<RollCount>9</RollCount> 
+		<LabelMoreCount>10</LabelMoreCount>
+		<CostScaleAddtion>10</CostScaleAddtion>
+		<CycleScaleAddtion>10</CycleScaleAddtion>
+		<LabelCacheWeightAddtion>
+			<li Name="MeridianCache" Value="5000"/>
+		</LabelCacheWeightAddtion>
+		<SpecialFlag>NEEDCACHE_Cache3</SpecialFlag>
+	</Def>
+	
+	
+</List></BPQuenchingMethods>

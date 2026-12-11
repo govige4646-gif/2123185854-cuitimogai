@@ -1,0 +1,33 @@
+<BPQuenchingMethods><List>
+<Def Name="BPQuenchingMethods_LisaWu_1"><!--淬炼之法-->
+		<DisplayName>滕达淬体法</DisplayName>
+		<Desc>以腾达之力催动精华淬体，淬炼三七二十一次，几率淬炼出更高级的进化结果。</Desc> 
+		<RollCount>21</RollCount> 
+		<CycleScaleAddtion>2</CycleScaleAddtion>
+		<LabelMoreCount>10</LabelMoreCount>
+		<CostScaleAddtion>3</CostScaleAddtion>
+		<LabelCacheWeightAddtion>
+			<li Name="Cache1" Value="10000"/>
+			<li Name="Cache2" Value="7000"/>
+			<li Name="Cache3" Value="3000"/>
+			<li Name="Cache4" Value="1400"/>
+			<li Name="Cache5" Value="500"/>
+		</LabelCacheWeightAddtion>
+		<SpecialFlag>NEEDCACHE_Cache3</SpecialFlag>
+	</Def>
+	<Def Name="BPQuenchingMethods_LisaWu_2"><!--淬炼之法-->
+		<DisplayName>正反两仪淬体功</DisplayName>
+		<Desc>在体内二分阴阳，是以一次淬炼可有两次的功效。</Desc> 
+		<RollCount>2</RollCount> 
+		<CycleScaleAddtion>20</CycleScaleAddtion>
+		<LabelMoreCount>10</LabelMoreCount>
+		<CostScaleAddtion>20</CostScaleAddtion>
+		<LabelCacheWeightAddtion>
+			<li Name="Cache1" Value="8000"/>
+			<li Name="Cache2" Value="7000"/>
+			<li Name="Cache3" Value="3000"/>
+			<li Name="Cache5" Value="500"/>
+		</LabelCacheWeightAddtion>
+		<SpecialFlag></SpecialFlag>
+	</Def>
+</List></BPQuenchingMethods>
